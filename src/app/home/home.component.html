@@ -12,3 +12,28 @@
         GitHub
     </a>
 </div>
+
+<!-- Home: zwei Spalten, links Frontend-Projekte, rechts Backend -->
+<div class="container pb-5">
+    <div class="row">
+        <div class="col-md-6">
+            <h3>Frontend</h3>
+            <div *ngFor="let p of service.projects">
+                <div class="card mb-3" *ngIf="p.type == 'frontend'">
+                    <div class="card-body">
+                        <h5 class="card-title">{{ p.title }}</h5>
+                        <h6 class="my-subtitle">{{ p.technologies }}</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <h3>Backend</h3>
+            <div class="card mb-3">
+                <div class="card-body">
+                    <p class="card-text">Bald verfügbar. Ich lerne gerade Java-Backend-Entwicklung (bis 05/2027).</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
