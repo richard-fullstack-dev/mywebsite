@@ -6,4 +6,6 @@ export class Project {
     technologies: string = ""
     liveUrl: string = ""
     githubUrl: string = ""
+    // Bilder: Liste mit Pfaden zu den Bildern, zB "assets/movie-app.png"
+    images: string[] = []
 }
