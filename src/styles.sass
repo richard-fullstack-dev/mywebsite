@@ -32,3 +32,9 @@ body
 // Home: Untertitel in der Hauptfarbe
 .my-subtitle
     color: $primary-color
+
+// Projekte: Karten mit Rundung, Schatten und blauem Rand oben
+.card
+    +rounded-corners()
+    +drop-shadow()
+    border-top: 4px solid $primary-color
