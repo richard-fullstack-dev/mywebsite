@@ -17,19 +17,46 @@
 <!-- Home: zwei Spalten, links Frontend-Projekte, rechts Backend -->
 <div class="container pb-5">
     <div class="row">
-        <div class="col-md-6">
+        <!-- Spalten: auch auf dem Handy nebeneinander (col-6) -->
+        <div class="col-6">
             <h3>Frontend</h3>
             <div *ngFor="let p of service.projects">
-                <!-- Karte ist klickbar und führt zur Projektseite -->
-                <div class="card mb-3" routerLink="/projects" *ngIf="p.type == 'frontend'">
-                    <div class="card-body">
-                        <h5 class="card-title">{{ p.title }}</h5>
-                        <h6 class="my-subtitle">{{ p.technologies }}</h6>
+                <!-- Karte: links Text, rechts kleines Carousel mit Bildern, beides mittig (mt-0 gegen den Abstand oben) -->
+                <div class="card mb-3" *ngIf="p.type == 'frontend'">
+                    <div class="row g-0 align-items-center mt-0">
+                        <div class="col-md-6">
+                            <!-- Platz oben und unten: die Karte bleibt gleich hoch; Text mittig -->
+                            <div class="card-body py-4 text-center">
+                                <h5 class="card-title"><a routerLink="/projects">{{ p.title }}</a></h5>
+                                <!-- Jede Technologie steht in einer eigenen Zeile (Text beim Komma geteilt) -->
+                                <h6 class="my-subtitle mb-1" *ngFor="let t of p.technologies.split(', ')">{{ t }}</h6>
+                            </div>
+                        </div>
+                        <!-- Carousel: nur wenn das Projekt Bilder hat, mit kleinem Rahmen, halbe Breite der Karte -->
+                        <div class="col-md-6" *ngIf="p.images.length > 0">
+                            <!-- Bildwechsel alle 2 Sekunden (2000 Millisekunden) -->
+                            <div id="carouselHome" class="carousel slide border m-2" data-bs-ride="carousel" data-bs-interval="2000" data-bs-pause="false">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item" *ngFor="let img of p.images; index as i" [ngClass]="{'active': i == 0}">
+                                        <!-- Klick auf das Bild öffnet die Live-Seite des Projekts -->
+                                        <a href="{{ p.liveUrl }}" target="_blank"><img src="{{ img }}" class="d-block w-100" alt="{{ p.title }}"></a>
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#carouselHome" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Previous</span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#carouselHome" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Next</span>
+                                </button>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-        <div class="col-md-6">
+        <div class="col-6">
             <h3>Backend</h3>
             <div class="card mb-3">
                 <div class="card-body">

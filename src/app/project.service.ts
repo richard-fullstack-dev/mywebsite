@@ -22,6 +22,8 @@ export class ProjectService {
     p.technologies = "Angular, TypeScript, Bootstrap, Sass, Firebase"
     p.liveUrl = "https://richard-movies.web.app"
     p.githubUrl = "https://github.com/richard-fullstack-dev/hosting_movie-rating-app"
+    // Bilder der Movie Rating App: Dateinamen im Ordner assets
+    p.images = ["assets/movie-app.png", "assets/movie-app-2.png", "assets/movie-app-3.png"]
     this.projects.push(p)
   }
 }
