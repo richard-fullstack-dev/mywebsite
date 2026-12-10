@@ -11,7 +11,8 @@
         },
         "@schematics/angular:component": {
           "skipTests": true,
-          "standalone": false
+          "standalone": false,
+          "style": "sass"
         },
         "@schematics/angular:directive": {
           "skipTests": true,
@@ -53,9 +54,10 @@
               "src/assets"
             ],
             "styles": [
-              "src/styles.css"
+              "src/styles.sass"
             ],
-            "scripts": []
+            "scripts": [],
+            "inlineStyleLanguage": "sass"
           },
           "configurations": {
             "production": {
@@ -112,9 +114,10 @@
               "src/assets"
             ],
             "styles": [
-              "src/styles.css"
+              "src/styles.sass"
             ],
-            "scripts": []
+            "scripts": [],
+            "inlineStyleLanguage": "sass"
           }
         }
       }
