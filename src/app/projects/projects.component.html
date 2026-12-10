@@ -2,12 +2,39 @@
 <div class="container py-5">
     <h1>Meine Projekte</h1>
     <div class="row">
-        <div class="col-md-6 col-lg-4 mb-4" *ngFor="let p of service.projects">
+        <!-- Jede Karte hat die volle Breite (col-12), damit Text und Carousel nebeneinander passen -->
+        <div class="col-12 mb-4" *ngFor="let p of service.projects">
             <div class="card h-100">
-                <div class="card-body">
-                    <h5 class="card-title">{{ p.title }}</h5>
-                    <h6 class="my-subtitle">{{ p.technologies }}</h6>
-                    <p class="card-text">{{ p.description }}</p>
+                <!-- Karte: links Text, rechts kleines Carousel mit Bildern, beides mittig (mt-0 gegen den Abstand oben) -->
+                <div class="row g-0 align-items-center mt-0">
+                    <div class="col-md-6">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">{{ p.title }}</h5>
+                            <!-- Jede Technologie steht in einer eigenen Zeile (Text beim Komma geteilt) -->
+                            <h6 class="my-subtitle mb-1" *ngFor="let t of p.technologies.split(', ')">{{ t }}</h6>
+                            <p class="card-text mt-3">{{ p.description }}</p>
+                        </div>
+                    </div>
+                    <!-- Carousel: nur wenn das Projekt Bilder hat, gleich wie auf der Startseite -->
+                    <div class="col-md-6" *ngIf="p.images.length > 0">
+                        <!-- Bildwechsel alle 2 Sekunden (2000 Millisekunden) -->
+                        <div id="carouselProjects" class="carousel slide border m-2" data-bs-ride="carousel" data-bs-interval="2000" data-bs-pause="false">
+                            <div class="carousel-inner">
+                                <div class="carousel-item" *ngFor="let img of p.images; index as i" [ngClass]="{'active': i == 0}">
+                                    <!-- Klick auf das Bild öffnet die Live-Seite des Projekts -->
+                                    <a href="{{ p.liveUrl }}" target="_blank"><img src="{{ img }}" class="d-block w-100" alt="{{ p.title }}"></a>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselProjects" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carouselProjects" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
                 </div>
                 <div class="card-footer">
                     <a class="btn btn-primary me-2" href="{{ p.liveUrl }}" target="_blank" *ngIf="p.liveUrl">
