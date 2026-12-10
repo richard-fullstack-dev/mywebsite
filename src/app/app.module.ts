@@ -31,7 +31,7 @@ import { getDatabase, provideDatabase } from '@angular/fire/database';
   ],
   providers: [
     // Firebase: Verbindung zum Projekt, Anmeldung und Datenbank
-    provideFirebaseApp(() => initializeApp({"projectId":"richard-fullstack","appId":"1:197189042397:web:114cc7faa51bae0ff59b34","storageBucket":"richard-fullstack.firebasestorage.app","apiKey":"AIzaSyDJ•••••••••••••••••••••••••••••••","authDomain":"richard-fullstack.firebaseapp.com","messagingSenderId":"197189042397","measurementId":"G-791TN5M7PP"})),
+    provideFirebaseApp(() => initializeApp({"projectId":"richard-fullstack","appId":"1:197189042397:web:114cc7faa51bae0ff59b34","storageBucket":"richard-fullstack.firebasestorage.app","apiKey":"AIzaSyDJ9s-ZhfUMVjpzG2x_GVbR57DysLfDjiw","authDomain":"richard-fullstack.firebaseapp.com","messagingSenderId":"197189042397","measurementId":"G-791TN5M7PP"})),
     provideAuth(() => getAuth()),
     provideDatabase(() => getDatabase())
   ],
