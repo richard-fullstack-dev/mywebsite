@@ -10,6 +10,9 @@ import { ContactComponent } from './contact/contact.component';
 import { FooterComponent } from './footer/footer.component';
 import { LanguagesComponent } from './languages/languages.component';
 import { ImpressumComponent } from './impressum/impressum.component';
+import { initializeApp, provideFirebaseApp } from '@angular/fire/app';
+import { getAuth, provideAuth } from '@angular/fire/auth';
+import { getDatabase, provideDatabase } from '@angular/fire/database';
 
 @NgModule({
   declarations: [
@@ -26,7 +29,12 @@ import { ImpressumComponent } from './impressum/impressum.component';
     BrowserModule,
     AppRoutingModule
   ],
-  providers: [],
+  providers: [
+    // Firebase: Verbindung zum Projekt, Anmeldung und Datenbank
+    provideFirebaseApp(() => initializeApp({"projectId":"richard-fullstack","appId":"1:197189042397:web:114cc7faa51bae0ff59b34","storageBucket":"richard-fullstack.firebasestorage.app","apiKey":"AIzaSyDJ•••••••••••••••••••••••••••••••","authDomain":"richard-fullstack.firebaseapp.com","messagingSenderId":"197189042397","measurementId":"G-791TN5M7PP"})),
+    provideAuth(() => getAuth()),
+    provideDatabase(() => getDatabase())
+  ],
   bootstrap: [AppComponent]
 })
 export class AppModule { }
