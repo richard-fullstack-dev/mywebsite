@@ -30,6 +30,19 @@
                         Kontakt
                     </a>
                 </li>
+                <!-- Theme-Wechsel: zeigt das aktuelle Theme (Sonne = Hell, Mond = Dunkel), Klick wechselt -->
+                <li class="nav-item" style="cursor: pointer;">
+                    <a class="nav-link" (click)="themeSwitch()">
+                        <span *ngIf="!isDark">
+                            <i class="bi bi-sun-fill"></i>
+                            Hell
+                        </span>
+                        <span *ngIf="isDark">
+                            <i class="bi bi-moon-fill"></i>
+                            Dunkel
+                        </span>
+                    </a>
+                </li>
             </ul>
             <app-languages></app-languages>
         </div>
