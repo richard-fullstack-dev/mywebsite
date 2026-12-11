@@ -8,4 +8,7 @@ export class Project {
     githubUrl: string = ""
     // Bilder: Liste mit Pfaden zu den Bildern, zB "assets/movie-app.png"
     images: string[] = []
+    // Beschreibung auf Englisch und Ungarisch (die deutsche steht in description)
+    descriptionEn: string = ""
+    descriptionHu: string = ""
 }
