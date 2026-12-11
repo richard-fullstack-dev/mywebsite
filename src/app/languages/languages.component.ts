@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { LanguageService } from '../language.service';
 
 @Component({
   selector: 'app-languages',
@@ -7,4 +8,6 @@ import { Component } from '@angular/core';
 })
 export class LanguagesComponent {
 
+  // Service: liefert die Texte und die gewählte Sprache
+  constructor(public language: LanguageService) { }
 }

@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { LanguageService } from '../language.service';
 
 @Component({
   selector: 'app-navbar',
@@ -10,8 +11,8 @@ export class NavbarComponent {
   // Anzeige: true = dunkles Theme ist aktiv
   isDark: boolean = false
 
-  // Beim Start das gespeicherte Theme laden
-  constructor() {
+  // Beim Start das gespeicherte Theme laden; der Service liefert die Texte
+  constructor(public language: LanguageService) {
     this.getTheme()
   }
 

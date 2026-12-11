@@ -15,19 +15,19 @@
                 <li class="nav-item">
                     <a class="nav-link" routerLink="home">
                         <i class="bi bi-house-fill"></i>
-                        Home
+                        {{ language.t.navHome }}
                     </a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" routerLink="projects">
                         <i class="bi bi-folder-fill"></i>
-                        Projekte
+                        {{ language.t.navProjects }}
                     </a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" routerLink="contact">
                         <i class="bi bi-envelope-fill"></i>
-                        Kontakt
+                        {{ language.t.navContact }}
                     </a>
                 </li>
                 <!-- Theme-Wechsel: zeigt das aktuelle Theme (Sonne = Hell, Mond = Dunkel), Klick wechselt -->
@@ -35,11 +35,11 @@
                     <a class="nav-link" (click)="themeSwitch()">
                         <span *ngIf="!isDark">
                             <i class="bi bi-sun-fill"></i>
-                            Hell
+                            {{ language.t.themeLight }}
                         </span>
                         <span *ngIf="isDark">
                             <i class="bi bi-moon-fill"></i>
-                            Dunkel
+                            {{ language.t.themeDark }}
                         </span>
                     </a>
                 </li>

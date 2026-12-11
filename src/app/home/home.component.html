@@ -1,13 +1,12 @@
 <!-- Home: Begrüßung und kurze Vorstellung -->
 <div class="container py-5">
-    <h1>Hallo, ich bin Richard</h1>
-    <h4 class="my-subtitle">Junior Frontend Entwickler · Java-Backend-Ausbildung bis 05/2027</h4>
+    <h1>{{ language.t.homeTitle }}</h1>
+    <h4 class="my-subtitle">{{ language.t.homeSubtitle }}</h4>
     <p>
-        Ich lebe seit 2017 in Österreich (Fehring). Seit 2025 beschäftige ich mich mit Frontend-Entwicklung.
-        Jetzt lerne ich Java-Backend-Entwicklung.
+        {{ language.t.homeIntro }}
     </p>
     <!-- Link mit / am Anfang, damit der Pfad immer stimmt -->
-    <a class="btn btn-primary me-2" routerLink="/projects">Projekte ansehen</a>
+    <a class="btn btn-primary me-2" routerLink="/projects">{{ language.t.viewProjects }}</a>
     <a class="btn btn-outline-dark" href="https://github.com/richard-fullstack-dev" target="_blank">
         <i class="bi bi-github"></i>
         GitHub
@@ -19,7 +18,7 @@
     <div class="row">
         <!-- Spalten: auch auf dem Handy nebeneinander (col-6) -->
         <div class="col-6">
-            <h3>Frontend</h3>
+            <h3>{{ language.t.frontend }}</h3>
             <div *ngFor="let p of service.projects">
                 <!-- Karte: links Text, rechts kleines Carousel mit Bildern, beides mittig (mt-0 gegen den Abstand oben) -->
                 <div class="card mb-3" *ngIf="p.type == 'frontend'">
@@ -57,10 +56,10 @@
             </div>
         </div>
         <div class="col-6">
-            <h3>Backend</h3>
+            <h3>{{ language.t.backend }}</h3>
             <div class="card mb-3">
                 <div class="card-body">
-                    <p class="card-text">Bald verfügbar. Ich lerne gerade Java-Backend-Entwicklung (bis 05/2027).</p>
+                    <p class="card-text">{{ language.t.backendSoon }}</p>
                 </div>
             </div>
         </div>
