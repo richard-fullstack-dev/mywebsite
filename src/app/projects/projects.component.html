@@ -1,6 +1,6 @@
 <!-- Projekte: eine Karte für jedes Projekt aus dem Service -->
 <div class="container py-5">
-    <h1>Meine Projekte</h1>
+    <h1>{{ language.t.projectsTitle }}</h1>
     <div class="row">
         <!-- Jede Karte hat die volle Breite (col-12), damit Text und Carousel nebeneinander passen -->
         <div class="col-12 mb-4" *ngFor="let p of service.projects">
@@ -12,7 +12,10 @@
                             <h5 class="card-title">{{ p.title }}</h5>
                             <!-- Jede Technologie steht in einer eigenen Zeile (Text beim Komma geteilt) -->
                             <h6 class="my-subtitle mb-1" *ngFor="let t of p.technologies.split(', ')">{{ t }}</h6>
-                            <p class="card-text mt-3">{{ p.description }}</p>
+                            <!-- Beschreibung: nur die Sprache, die gerade gewählt ist -->
+                            <p class="card-text mt-3" *ngIf="language.lang == 'de'">{{ p.description }}</p>
+                            <p class="card-text mt-3" *ngIf="language.lang == 'en'">{{ p.descriptionEn }}</p>
+                            <p class="card-text mt-3" *ngIf="language.lang == 'hu'">{{ p.descriptionHu }}</p>
                         </div>
                     </div>
                     <!-- Carousel: nur wenn das Projekt Bilder hat, gleich wie auf der Startseite -->
