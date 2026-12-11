@@ -46,3 +46,13 @@ body
 // Projekte: Abstand zwischen Titel und Karten
 .row
     margin-top: 20px
+
+// Dunkles Theme: Hintergrund und Schrift der Seite
+body[data-bs-theme="dark"]
+    background-color: $text-color
+    color: $light-color
+
+// Dunkles Theme: der Knopf GitHub bleibt lesbar
+body[data-bs-theme="dark"] .btn-outline-dark
+    color: $light-color
+    border-color: $light-color
