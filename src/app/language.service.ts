@@ -65,7 +65,7 @@ export class LanguageService {
       themeLight: 'Világos',
       themeDark: 'Sötét',
 
-      homeTitle: 'Szia, Richard vagyok',
+      homeTitle: 'Üdv, Richárd vagyok',
       homeSubtitle: 'Junior frontend fejlesztő · Java backend képzés 2027. májusig',
       homeIntro: '2017 óta élek Ausztriában (Fehring). 2025 óta foglalkozom frontend fejlesztéssel. Most Java backend fejlesztést tanulok.',
       viewProjects: 'Projektek megtekintése',
