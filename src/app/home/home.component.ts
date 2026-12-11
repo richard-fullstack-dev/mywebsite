@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { ProjectService } from '../project.service';
+import { LanguageService } from '../language.service';
 
 @Component({
   selector: 'app-home',
@@ -8,6 +9,6 @@ import { ProjectService } from '../project.service';
 })
 export class HomeComponent {
 
-  // Service: liefert die Liste der Projekte
-  constructor(public service: ProjectService) { }
+  // Service: liefert die Liste der Projekte und die Texte der Sprache
+  constructor(public service: ProjectService, public language: LanguageService) { }
 }
