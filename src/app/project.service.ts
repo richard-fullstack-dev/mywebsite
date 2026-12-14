@@ -9,6 +9,9 @@ export class ProjectService {
   // Liste aller Projekte für die Projektseite
   projects: Project[] = []
 
+  // Liste der Kundenprojekte für die eigene Seite
+  customerProjects: Project[] = []
+
   constructor() {
     this.seed()
   }
@@ -28,5 +31,19 @@ export class ProjectService {
     // Bilder der Movie Rating App: Dateinamen im Ordner assets
     p.images = ["assets/movie-app.png", "assets/movie-app-2.png", "assets/movie-app-3.png"]
     this.projects.push(p)
+
+    // Kundenprojekt: Webseite für das Nagelstudio Lunulanails
+    let c = new Project()
+    c.title = "Lunulanails Nagelstudio Gleisdorf"
+    c.description = "Webseite für das Nagelstudio Lunulanails in Gleisdorf mit Startseite, Leistungen, Preisen, Referenzen, Über mich und Kontakt. Mit Angular, Sass und Bootstrap gebaut und mit Firebase Hosting veröffentlicht."
+    c.descriptionEn = "Website for the nail studio Lunulanails in Gleisdorf with home, services, prices, references, about me and contact. Built with Angular, Sass and Bootstrap and published with Firebase Hosting."
+    c.descriptionHu = "Weboldal a gleisdorfi Lunulanails körömstúdiónak: főoldal, szolgáltatások, árak, referenciák, rólam és kapcsolat. Angularral, Sass-szal és Bootstrappel készült, Firebase Hostingon van közzétéve."
+    c.type = "customer"
+    c.technologies = "Angular, TypeScript, Bootstrap, Sass, Firebase Hosting"
+    c.liveUrl = "https://lunula-nails.web.app"
+    c.githubUrl = "https://github.com/richard-fullstack-dev/lunulanails"
+    // Bilder von Lunulanails: Dateinamen im Ordner assets
+    c.images = ["assets/lunulanails-1.png", "assets/lunulanails-2.png", "assets/lunulanails-3.png", "assets/lunulanails-4.png"]
+    this.customerProjects.push(c)
   }
 }
