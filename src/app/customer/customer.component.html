@@ -1,1 +1,85 @@
-<p>customer works!</p>
+<!-- Kundenaufträge: Titel, Einleitung und eine Karte für jedes Kundenprojekt -->
+<div class="container py-5">
+    <h1>{{ language.t.customerTitle }}</h1>
+    <p>{{ language.t.customerIntro }}</p>
+    <div class="row">
+        <div class="col-12 mb-4" *ngFor="let p of service.customerProjects">
+            <div class="card h-100">
+                <!-- Karte: links Text, rechts Carousel mit Bildern -->
+                <div class="row g-0 align-items-center mt-0">
+                    <div class="col-md-6">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">{{ p.title }}</h5>
+                            <!-- Jede Technologie steht in einer eigenen Zeile -->
+                            <h6 class="my-subtitle mb-1" *ngFor="let t of p.technologies.split(', ')">{{ t }}</h6>
+                            <!-- Beschreibung: nur die gewählte Sprache -->
+                            <p class="card-text mt-3" *ngIf="language.lang == 'de'">{{ p.description }}</p>
+                            <p class="card-text mt-3" *ngIf="language.lang == 'en'">{{ p.descriptionEn }}</p>
+                            <p class="card-text mt-3" *ngIf="language.lang == 'hu'">{{ p.descriptionHu }}</p>
+                        </div>
+                    </div>
+                    <!-- Carousel: eigene ID, weil es auf einer anderen Seite steht -->
+                    <div class="col-md-6" *ngIf="p.images.length > 0">
+                        <div id="carouselCustomer" class="carousel slide border m-2" data-bs-ride="carousel" data-bs-interval="2000" data-bs-pause="false">
+                            <div class="carousel-inner">
+                                <div class="carousel-item" *ngFor="let img of p.images; index as i" [ngClass]="{'active': i == 0}">
+                                    <a href="{{ p.liveUrl }}" target="_blank"><img src="{{ img }}" class="d-block w-100" alt="{{ p.title }}"></a>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselCustomer" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carouselCustomer" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <a class="btn btn-primary me-2" href="{{ p.liveUrl }}" target="_blank" *ngIf="p.liveUrl">
+                        <i class="bi bi-box-arrow-up-right"></i>
+                        Live
+                    </a>
+                    <a class="btn btn-outline-dark" href="{{ p.githubUrl }}" target="_blank" *ngIf="p.githubUrl">
+                        <i class="bi bi-github"></i>
+                        GitHub
+                    </a>
+                    <!-- Ablauf: Knopf neben GitHub, klappt die Schritte des Projekts auf und zu -->
+                    <button class="btn btn-outline-dark ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSteps"
+                        aria-expanded="false" aria-controls="collapseSteps" *ngIf="p.steps.length > 0">
+                        <i class="bi bi-info-circle"></i>
+                        {{ language.t.customerStepsTitle }}
+                    </button>
+                    <!-- KI-Einsatz: eigener Knopf, klappt den Text auf und zu -->
+                    <button class="btn btn-outline-dark ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAi"
+                        aria-expanded="false" aria-controls="collapseAi" *ngIf="p.ai != ''">
+                        <i class="bi bi-stars"></i>
+                        {{ language.t.customerAiTitle }}
+                    </button>
+                    <!-- Hinweis: zeigt, dass die Knöpfe anklickbar sind -->
+                    <small class="d-block mt-2 text-muted" *ngIf="p.steps.length > 0">{{ language.t.customerHint }}</small>
+                    <!-- Schritte: nur die gewählte Sprache -->
+                    <div class="collapse" id="collapseSteps" *ngIf="p.steps.length > 0">
+                        <ul class="list-unstyled mt-3 mb-0" *ngIf="language.lang == 'de'">
+                            <li *ngFor="let step of p.steps">{{ step }}</li>
+                        </ul>
+                        <ul class="list-unstyled mt-3 mb-0" *ngIf="language.lang == 'en'">
+                            <li *ngFor="let step of p.stepsEn">{{ step }}</li>
+                        </ul>
+                        <ul class="list-unstyled mt-3 mb-0" *ngIf="language.lang == 'hu'">
+                            <li *ngFor="let step of p.stepsHu">{{ step }}</li>
+                        </ul>
+                    </div>
+                    <!-- KI-Text: nur die gewählte Sprache -->
+                    <div class="collapse" id="collapseAi" *ngIf="p.ai != ''">
+                        <p class="mt-3 mb-0" *ngIf="language.lang == 'de'">{{ p.ai }}</p>
+                        <p class="mt-3 mb-0" *ngIf="language.lang == 'en'">{{ p.aiEn }}</p>
+                        <p class="mt-3 mb-0" *ngIf="language.lang == 'hu'">{{ p.aiHu }}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
