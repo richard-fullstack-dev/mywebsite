@@ -13,6 +13,7 @@ import { ImpressumComponent } from './impressum/impressum.component';
 import { initializeApp, provideFirebaseApp } from '@angular/fire/app';
 import { getAuth, provideAuth } from '@angular/fire/auth';
 import { getDatabase, provideDatabase } from '@angular/fire/database';
+import { CustomerComponent } from './customer/customer.component';
 
 @NgModule({
   declarations: [
@@ -23,7 +24,8 @@ import { getDatabase, provideDatabase } from '@angular/fire/database';
     ContactComponent,
     FooterComponent,
     LanguagesComponent,
-    ImpressumComponent
+    ImpressumComponent,
+    CustomerComponent
   ],
   imports: [
     BrowserModule,
