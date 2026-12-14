@@ -45,6 +45,9 @@ export class LanguageService {
       customerAiTitle: 'Wo ich KI genutzt habe',
       customerAi: 'Die KI hat die Fotos für die Seite zugeschnitten und mit dem Logo versehen und meine Screenshots auf gleiche Größe zugeschnitten. Sie hat außerdem die handgeschriebene Preisnotiz von Diana gelesen und Vorschläge für Code und Texte gemacht. Ich habe alles eingefügt, im Browser geprüft und selbst committet, gepusht und gemergt. Layout, Farben und Reihenfolge kommen von mir.',
 
+      // Hinweis: zeigt, dass die Knöpfe anklickbar sind
+      customerHint: 'Klicke auf die Knöpfe für mehr Details.',
+
       impressum: 'Impressum'
     },
 
@@ -83,6 +86,9 @@ export class LanguageService {
       customerAiTitle: 'Where I used AI',
       customerAi: 'The AI cropped the photos for the site and added the logo, and cropped my screenshots to the same size. It also read the handwritten price note from Diana and made suggestions for code and texts. I pasted everything in, checked it in the browser and committed, pushed and merged it myself. Layout, colors and order are from me.',
 
+      // Hinweis: zeigt, dass die Knöpfe anklickbar sind
+      customerHint: 'Click the buttons for more details.',
+
       impressum: 'Legal notice'
     },
 
@@ -120,6 +126,9 @@ export class LanguageService {
       customerReadme: 'Bővebben a README-ben a GitHubon',
       customerAiTitle: 'Hol használtam MI-t',
       customerAi: 'Az MI a weboldal fotóit körbevágta és ellátta a logóval, a képernyőképeimet pedig egyforma méretűre vágta. Elolvasta Diana kézzel írt árjegyzékét is, és javaslatokat tett a kódhoz és a szövegekhez. Mindent én illesztettem be, a böngészőben ellenőriztem, és magam commitoltam, pusholtam és mergeltem. Az elrendezés, a színek és a sorrend tőlem származik.',
+
+      // Hinweis: zeigt, dass die Knöpfe anklickbar sind
+      customerHint: 'Kattints a gombokra a részletekért.',
 
       impressum: 'Impresszum'
     }
