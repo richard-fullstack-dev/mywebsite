@@ -11,4 +11,12 @@ export class Project {
     // Beschreibung auf Englisch und Ungarisch (die deutsche steht in description)
     descriptionEn: string = ""
     descriptionHu: string = ""
+    // Ablauf: Schritte, wie das Projekt entstanden ist (Deutsch, Englisch, Ungarisch)
+    steps: string[] = []
+    stepsEn: string[] = []
+    stepsHu: string[] = []
+    // KI-Einsatz: wo die KI geholfen hat (Deutsch, Englisch, Ungarisch)
+    ai: string = ""
+    aiEn: string = ""
+    aiHu: string = ""
 }
