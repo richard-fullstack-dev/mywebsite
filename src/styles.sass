@@ -104,3 +104,16 @@ body[data-bs-theme="dark"] .btn-outline-dark
         height: 48px
         margin-top: -7px
         margin-bottom: 0
+
+// Kontakt: rundes Profilfoto mit blauem Rand
+.my-photo
+    width: 160px
+    height: 160px
+    border-radius: 50%
+    border: 4px solid $primary-color
+
+// Kontakt: großes Foto mit runden Ecken und Schatten, nicht zu breit
+.my-photo-big
+    max-width: 300px
+    +rounded-corners(12px)
+    +drop-shadow()
