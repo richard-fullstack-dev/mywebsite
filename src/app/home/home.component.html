@@ -1,5 +1,5 @@
 <!-- Home: Begrüßung und kurze Vorstellung -->
-<div class="container py-5">
+<div class="container py-5 my-space-top">
     <h1>{{ language.t.homeTitle }}</h1>
     <h4 class="my-subtitle">{{ language.t.homeSubtitle }}</h4>
     <p>
@@ -13,8 +13,51 @@
     </a>
 </div>
 
+<!-- Home: Kundenauftrag zuerst, damit man gleich das echte Projekt sieht -->
+<div class="container pb-3 my-space-top">
+    <!-- Überschrift: mit Linie darunter, so sieht man zwei getrennte Bereiche -->
+    <h2 class="border-bottom pb-2 mb-3">{{ language.t.navCustomer }}</h2>
+    <div *ngFor="let p of service.customerProjects">
+        <!-- Karte: links Titel und Technologien, rechts Carousel mit Bildern -->
+        <div class="card mb-3">
+            <div class="row g-0 align-items-center mt-0">
+                <div class="col-md-6">
+                    <div class="card-body py-4 text-center">
+                        <!-- Klick auf den Titel öffnet die Seite Kundenaufträge -->
+                        <h5 class="card-title"><a routerLink="/customer">{{ p.title }}</a></h5>
+                        <!-- Jede Technologie steht in einer eigenen Zeile -->
+                        <h6 class="my-subtitle mb-1" *ngFor="let t of p.technologies.split(', ')">{{ t }}</h6>
+                    </div>
+                </div>
+                <!-- Carousel: eigene ID, weil es auf der Startseite schon eins gibt -->
+                <div class="col-md-6" *ngIf="p.images.length > 0">
+                    <div id="carouselHomeCustomer" class="carousel slide border m-2" data-bs-ride="carousel" data-bs-interval="2000" data-bs-pause="false">
+                        <div class="carousel-inner">
+                            <div class="carousel-item" *ngFor="let img of p.images; index as i" [ngClass]="{'active': i == 0}">
+                                <a href="{{ p.liveUrl }}" target="_blank"><img src="{{ img }}" class="d-block w-100" alt="{{ p.title }}"></a>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselHomeCustomer" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselHomeCustomer" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
 <!-- Home: zwei Spalten, links Frontend-Projekte, rechts Backend -->
-<div class="container pb-5">
+<div class="container pb-5 my-space-bottom">
+    <!-- Überschrift: gleicher Titel wie auf der Seite Projekte, gleich gestaltet wie Kundenaufträge -->
+    <h2 class="border-bottom pb-2 my-space-section mb-3">{{ language.t.projectsTitle }}</h2>
+    <!-- Kurzer Text: sagt, was unter der Überschrift kommt -->
+    <p class="text-muted my-space-text">{{ language.t.projectsIntro }}</p>
     <div class="row">
         <!-- Spalten: auch auf dem Handy nebeneinander (col-6) -->
         <div class="col-6">
