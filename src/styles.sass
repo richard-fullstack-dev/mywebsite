@@ -130,3 +130,12 @@ body[data-bs-theme="dark"] .btn-outline-dark
     flex-shrink: 0
     text-align: center
     margin-right: 8px
+
+// Footer: die Links dürfen in die nächste Zeile umbrechen
+.my-footer ul
+    flex-wrap: wrap
+
+// Footer: auf dem Handy beginnt die Linkzeile links wie der Text darüber
+@media (max-width: 575.98px)
+    .my-footer ul
+        margin-left: -16px
