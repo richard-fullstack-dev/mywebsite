@@ -104,3 +104,29 @@ body[data-bs-theme="dark"] .btn-outline-dark
         height: 48px
         margin-top: -7px
         margin-bottom: 0
+
+// Kontakt: rundes Profilfoto mit blauem Rand
+.my-photo
+    width: 100%
+    max-width: 210px
+    height: auto
+    vertical-align: bottom
+    border-radius: 50%
+    border: 4px solid $primary-color
+
+// Kontakt: großes Foto mit runden Ecken und Schatten, nicht zu breit
+.my-photo-big
+    max-width: 300px
+    +rounded-corners(12px)
+    +drop-shadow()
+
+// Kontakt: Icon und Text stehen nebeneinander, der Text bleibt auch bei Umbruch neben dem Icon
+.my-icon-list li
+    display: flex
+
+// Kontakt: alle Icons gleich breit, damit der Text in der Liste auf einer Linie beginnt
+.my-icon-list .bi
+    width: 1.5em
+    flex-shrink: 0
+    text-align: center
+    margin-right: 8px

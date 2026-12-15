@@ -51,6 +51,16 @@ export class LanguageService {
       // Startseite: kurzer Text unter Meine Projekte
       projectsIntro: 'Das sind meine eigenen Projekte aus der Frontend-Ausbildung.',
 
+      // Kontakt: Texte für die Seite Kontakt
+      contactTitle: 'Kontakt',
+      contactSubtitle: 'Schreib mir gern eine Nachricht',
+      contactIntro: 'Ich bin motiviert, fleißig und gewissenhaft. Ich lerne gern Neues und gebe nicht schnell auf. Ich möchte in einem Entwickler-Team arbeiten und gemeinsam mit anderen besser werden. Wenn du eine Stelle für einen Junior Frontend Entwickler hast oder einfach mit mir sprechen möchtest, melde dich gern bei mir.',
+      contactAboutTitle: 'Über mich',
+      contactLocation: 'Ich lebe seit 2017 in Österreich, aktuell in 8350 Fehring.',
+      contactEducation: 'Frontend-Ausbildung abgeschlossen, jetzt Java-Backend-Ausbildung bis 05/2027.',
+      contactSkills: 'Angular, TypeScript, Bootstrap, Sass, Firebase, Git und GitHub',
+      contactLanguages: 'Deutsch (B2), Englisch (Grundkenntnisse), Ungarisch (Muttersprache)',
+
       impressum: 'Impressum'
     },
 
@@ -95,6 +105,16 @@ export class LanguageService {
       // Startseite: kurzer Text unter Meine Projekte
       projectsIntro: 'These are my own projects from my frontend training.',
 
+      // Kontakt: Texte für die Seite Kontakt
+      contactTitle: 'Contact',
+      contactSubtitle: 'Feel free to send me a message',
+      contactIntro: 'I am motivated, hard-working and conscientious. I enjoy learning new things and I do not give up quickly. I want to work in a developer team and get better together with others. If you have a position for a junior frontend developer, or you just want to talk to me, please get in touch.',
+      contactAboutTitle: 'About me',
+      contactLocation: 'I have lived in Austria since 2017, currently in 8350 Fehring.',
+      contactEducation: 'Frontend training finished, now Java backend training until 05/2027.',
+      contactSkills: 'Angular, TypeScript, Bootstrap, Sass, Firebase, Git and GitHub',
+      contactLanguages: 'German (B2), English (basic), Hungarian (native)',
+
       impressum: 'Legal notice'
     },
 
@@ -138,6 +158,16 @@ export class LanguageService {
 
       // Startseite: kurzer Text unter Meine Projekte
       projectsIntro: 'Ezek a saját projektjeim a frontend képzésemből.',
+
+      // Kontakt: Texte für die Seite Kontakt
+      contactTitle: 'Kapcsolat',
+      contactSubtitle: 'Nyugodtan írj nekem',
+      contactIntro: 'Motivált, szorgalmas és lelkiismeretes vagyok. Szívesen tanulok újat, és nem adom fel könnyen. Fejlesztői csapatban szeretnék dolgozni, és másokkal együtt fejlődni. Ha van egy junior frontend fejlesztői állásod, vagy csak beszélgetnél velem, keress bátran.',
+      contactAboutTitle: 'Rólam',
+      contactLocation: '2017 óta élek Ausztriában, jelenleg a 8350 Fehringben.',
+      contactEducation: 'A frontend képzés kész, most Java backend képzés 2027. májusig.',
+      contactSkills: 'Angular, TypeScript, Bootstrap, Sass, Firebase, Git és GitHub',
+      contactLanguages: 'Német (B2), angol (alapszint), magyar (anyanyelv)',
 
       impressum: 'Impresszum'
     }
