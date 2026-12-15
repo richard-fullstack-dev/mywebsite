@@ -84,3 +84,23 @@ body[data-bs-theme="dark"] .btn-outline-dark
 // Startseite: ein Viertel mehr Abstand vor dem Footer (vorher 64px)
 .my-space-bottom
     margin-bottom: 16px
+
+// Logo in der Navbar: feste Höhe, die Mitte von "Richard" liegt auf der Mitte der Menüpunkte
+.my-logo
+    display: block
+    height: 63px
+    margin-top: -10px
+    margin-bottom: -19px
+
+// Logo: ab Breite 768px stehen alle Teile der Navbar auf einer Linie
+@media (min-width: 768px)
+    .my-navbar .container
+        align-items: baseline
+        padding-bottom: 4px
+
+// Logo: auf dem Handy kleiner und ohne Verschiebung
+@media (max-width: 767.98px)
+    .my-logo
+        height: 48px
+        margin-top: -7px
+        margin-bottom: 0
