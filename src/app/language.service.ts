@@ -33,7 +33,7 @@ export class LanguageService {
       // Kundenaufträge: Texte für die neue Seite
       navCustomer: 'Kundenaufträge',
       customerTitle: 'Meine Kundenaufträge',
-      customerIntro: 'Das ist meine erste fertige Webseite für ein echtes Unternehmen: das Nagelstudio Lunulanails in Gleisdorf. Ich habe die Seite kostenlos als Referenzprojekt gemacht, nach der genauen Beschreibung und den Wünschen von Diana, der Inhaberin. Texte und Fotos sind von Diana. Sie hat der Nutzung zugestimmt.',
+      customerIntro: 'Meine erste fertige Webseite für ein echtes Unternehmen. Kostenlos als Referenzprojekt gemacht. Texte und Fotos: Diana, mit ihrer Zustimmung.',
       customerStepsTitle: 'Wie die Seite entstand',
       customerSteps: [
         'Jedes Thema hatte einen eigenen Branch und jede kleine Änderung einen eigenen Commit.',
@@ -74,7 +74,7 @@ export class LanguageService {
       // Kundenaufträge: Texte für die neue Seite
       navCustomer: 'Client work',
       customerTitle: 'My client work',
-      customerIntro: 'This is my first finished website for a real business: the nail studio Lunulanails in Gleisdorf. I made the site for free as a reference project, based on the exact description and wishes of Diana, the owner. Texts and photos are from Diana. She agreed to their use.',
+      customerIntro: 'My first finished website for a real business. Made for free as a reference project. Texts and photos: Diana, with her consent.',
       customerStepsTitle: 'How the site was made',
       customerSteps: [
         'Every topic had its own branch and every small change its own commit.',
@@ -115,7 +115,7 @@ export class LanguageService {
       // Kundenaufträge: Texte für die neue Seite
       navCustomer: 'Megrendelések',
       customerTitle: 'Megrendeléseim',
-      customerIntro: 'Ez az első kész weboldalam egy valódi vállalkozásnak: a gleisdorfi Lunulanails körömstúdiónak. Ingyen, referenciamunkaként készítettem, a tulajdonos, Diana pontos leírása és kérései alapján. A szövegek és a fotók Dianától származnak, a használatukhoz hozzájárult.',
+      customerIntro: 'Az első kész weboldalam egy valódi vállalkozásnak. Ingyen, referenciamunkaként készült. A szövegek és a fotók Dianától származnak, a hozzájárulásával.',
       customerStepsTitle: 'Hogyan készült az oldal',
       customerSteps: [
         'Minden témának saját ága, minden kis változtatásnak saját commitja volt.',
