@@ -1,1 +1,61 @@
-<p>contact works!</p>
+<!-- Kontakt: Foto, kurze Vorstellung und Links -->
+<div class="container py-5">
+    <!-- Oben: rundes Foto links, Titel und Text rechts -->
+    <div class="row align-items-center">
+        <div class="col-md-3 text-center text-md-end align-self-md-end mb-4 mb-md-0">
+            <img class="my-photo" src="assets/richard-foto.jpg" alt="Richard">
+        </div>
+        <div class="col-md-9">
+            <h1>{{ language.t.contactTitle }}</h1>
+            <h4 class="my-subtitle">{{ language.t.contactSubtitle }}</h4>
+            <p>{{ language.t.contactIntro }}</p>
+            <!-- Knöpfe: auf dem Handy untereinander (d-grid), ab mittlerer Breite nebeneinander (d-md-flex) -->
+            <div class="d-grid gap-2 d-md-flex">
+                <a class="btn btn-primary" href="mailto:richard.fullstack.dev@gmail.com">
+                    <i class="bi bi-envelope-fill"></i>
+                    E-Mail
+                </a>
+                <a class="btn btn-outline-dark" href="https://github.com/richard-fullstack-dev" target="_blank">
+                    <i class="bi bi-github"></i>
+                    GitHub
+                </a>
+                <a class="btn btn-outline-dark" href="https://www.linkedin.com/in/richard-tavaszi-98b32b440/" target="_blank">
+                    <i class="bi bi-linkedin"></i>
+                    LinkedIn
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Unten: links Angaben über mich, rechts das große Foto -->
+    <div class="row mt-5">
+        <div class="col-md-7">
+            <h2 class="border-bottom pb-2 mb-3">{{ language.t.contactAboutTitle }}</h2>
+            <ul class="list-unstyled my-icon-list">
+                <li class="mb-2">
+                    <i class="bi bi-geo-alt-fill my-subtitle"></i>
+                    {{ language.t.contactLocation }}
+                </li>
+                <li class="mb-2">
+                    <i class="bi bi-mortarboard-fill my-subtitle"></i>
+                    {{ language.t.contactEducation }}
+                </li>
+                <li class="mb-2">
+                    <i class="bi bi-code-slash my-subtitle"></i>
+                    {{ language.t.contactSkills }}
+                </li>
+                <li class="mb-2">
+                    <i class="bi bi-translate my-subtitle"></i>
+                    {{ language.t.contactLanguages }}
+                </li>
+                <li class="mb-2">
+                    <i class="bi bi-envelope-fill my-subtitle"></i>
+                    <a href="mailto:richard.fullstack.dev@gmail.com">richard.fullstack.dev&#64;gmail.com</a>
+                </li>
+            </ul>
+        </div>
+        <div class="col-md-5 text-center mt-4 mt-md-0">
+            <img class="img-fluid my-photo-big" src="assets/richard-foto-vollbild.jpg" alt="Richard">
+        </div>
+    </div>
+</div>
