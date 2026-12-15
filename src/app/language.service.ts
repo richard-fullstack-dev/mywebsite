@@ -48,6 +48,9 @@ export class LanguageService {
       // Hinweis: zeigt, dass die Knöpfe anklickbar sind
       customerHint: 'Klicke auf die Knöpfe für mehr Details.',
 
+      // Startseite: kurzer Text unter Meine Projekte
+      projectsIntro: 'Das sind meine eigenen Projekte aus der Frontend-Ausbildung.',
+
       impressum: 'Impressum'
     },
 
@@ -89,6 +92,9 @@ export class LanguageService {
       // Hinweis: zeigt, dass die Knöpfe anklickbar sind
       customerHint: 'Click the buttons for more details.',
 
+      // Startseite: kurzer Text unter Meine Projekte
+      projectsIntro: 'These are my own projects from my frontend training.',
+
       impressum: 'Legal notice'
     },
 
@@ -129,6 +135,9 @@ export class LanguageService {
 
       // Hinweis: zeigt, dass die Knöpfe anklickbar sind
       customerHint: 'Kattints a gombokra a részletekért.',
+
+      // Startseite: kurzer Text unter Meine Projekte
+      projectsIntro: 'Ezek a saját projektjeim a frontend képzésemből.',
 
       impressum: 'Impresszum'
     }
