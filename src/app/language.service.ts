@@ -61,6 +61,45 @@ export class LanguageService {
       contactSkills: 'Angular, TypeScript, Bootstrap, Sass, Firebase, Git und GitHub',
       contactLanguages: 'Deutsch (B2), Englisch (Grundkenntnisse), Ungarisch (Muttersprache)',
 
+      // Making-of: Text für den Menüpunkt
+      navMakingOf: 'Entstehung',
+
+      // Making-of: Texte für die Seite Making-of
+      makingOfTitle: 'So entstand diese Seite',
+      makingOfIntro: 'Bei dieser Seite ist nicht das Design am wichtigsten. Wichtig ist, wie ich arbeite. Hier siehst du, wie ich Schritt für Schritt gearbeitet habe.',
+      makingOfLogoTitle: 'Mein Logo',
+      makingOfLogo: [
+        'Der Baum ersetzt das „i“ in „Richard“. Er steht für Wachstum. Die Äste sind wie Branches in Git: Ich arbeite in Versionen und Schritten.',
+        'Die Zeichen an den Ästen ({ }, </>, @) stehen für Code, Web und Kontakt. Ich habe nur zwei Farben benutzt: dunkelblau und weiß.'
+      ],
+      makingOfLogoIdea: 'Die Idee und die Form kommen von mir. Die KI hat das Bild als Code (SVG) gezeichnet.',
+      makingOfWorkTitle: 'Meine Arbeitsweise',
+      makingOfWork: [
+        'Kleine Schritte: Jede Änderung ist ein eigener Commit mit einer kurzen Nachricht, zum Beispiel "Add navbar".',
+        'Eigene Arbeitskopie: Jede neue Funktion hat einen eigenen Branch. Der Branch main bleibt stabil.',
+        'Prüfung vor dem Einbau: Neue Teile kommen mit einem Pull Request in main. Vorher teste ich die Seite im Browser und mit ng build.',
+        'Nachvollziehbar: In der Git-Historie sieht man, was ich wann geändert habe.',
+        'Dokumentiert: Im Code stehen kurze Kommentare. Meine Schritte halte ich schriftlich fest.',
+        'Eigener Code: Ich habe den Code selbst geschrieben, hauptsächlich mit Techniken aus meinem Kurs.'
+      ],
+      makingOfTechTitle: 'Technik',
+      makingOfTech: [
+        'Angular 17 (NgModule) und TypeScript',
+        'Bootstrap und Sass',
+        'Firebase Hosting',
+        'Drei Sprachen (DE, EN, HU) mit einem eigenen LanguageService'
+      ],
+      makingOfAiTitle: 'Wo ich KI genutzt habe',
+      makingOfAi: [
+        'Die KI hat mir das Ziel und Beispiele aus dem Kursmaterial gezeigt und meinen Code geprüft.',
+        'Das Logo: Idee, Form und Farben sind von mir. Die KI hat es als SVG-Code gezeichnet.',
+        'Die Übersetzungen (EN, HU) hat die KI vorgeschlagen. Ich habe sie geprüft.',
+        'Die Flaggen (SVG) hat die KI geschrieben. Ich habe die Dateien angelegt.',
+        'Die KI hat meine Screenshots auf die gleiche Größe zugeschnitten.',
+        'Die Commits, Branches und Pull Requests mache ich selbst.'
+      ],
+      makingOfRepo: 'Code auf GitHub ansehen',
+
       impressum: 'Impressum'
     },
 
@@ -115,6 +154,45 @@ export class LanguageService {
       contactSkills: 'Angular, TypeScript, Bootstrap, Sass, Firebase, Git and GitHub',
       contactLanguages: 'German (B2), English (basic), Hungarian (native)',
 
+      // Making-of: Text für den Menüpunkt
+      navMakingOf: 'How it was made',
+
+      // Making-of: Texte für die Seite Making-of
+      makingOfTitle: 'How this site was made',
+      makingOfIntro: 'The design is not the most important thing on this site. How I work is what matters. Here you can see how I worked step by step.',
+      makingOfLogoTitle: 'My logo',
+      makingOfLogo: [
+        'The tree replaces the "i" in "Richard". It stands for growth. The branches are like branches in Git: I work in versions and steps.',
+        'The signs on the branches ({ }, </>, @) stand for code, web and contact. I used only two colors: dark blue and white.'
+      ],
+      makingOfLogoIdea: 'The idea and the shape are mine. The AI drew the picture as code (SVG).',
+      makingOfWorkTitle: 'How I work',
+      makingOfWork: [
+        'Small steps: Every change is its own commit with a short message, for example "Add navbar".',
+        'Own working copy: Every new feature has its own branch. The main branch stays stable.',
+        'Check before merging: New parts go into main with a pull request. Before that I test the site in the browser and with ng build.',
+        'Easy to follow: The Git history shows what I changed and when.',
+        'Documented: There are short comments in the code. I write down my steps.',
+        'My own code: I wrote the code myself, mainly with techniques from my course.'
+      ],
+      makingOfTechTitle: 'Technology',
+      makingOfTech: [
+        'Angular 17 (NgModule) and TypeScript',
+        'Bootstrap and Sass',
+        'Firebase Hosting',
+        'Three languages (DE, EN, HU) with my own LanguageService'
+      ],
+      makingOfAiTitle: 'Where I used AI',
+      makingOfAi: [
+        'The AI showed me the goal and examples from the course material and checked my code.',
+        'The logo: the idea, shape and colors are mine. The AI drew it as SVG code.',
+        'The AI suggested the translations (EN, HU). I checked them.',
+        'The AI wrote the flags (SVG). I created the files.',
+        'The AI cropped my screenshots to the same size.',
+        'I make the commits, branches and pull requests myself.'
+      ],
+      makingOfRepo: 'View the code on GitHub',
+
       impressum: 'Legal notice'
     },
 
@@ -168,6 +246,45 @@ export class LanguageService {
       contactEducation: 'A frontend képzés kész, most Java backend képzés 2027. májusig.',
       contactSkills: 'Angular, TypeScript, Bootstrap, Sass, Firebase, Git és GitHub',
       contactLanguages: 'Német (B2), angol (alapszint), magyar (anyanyelv)',
+
+      // Making-of: Text für den Menüpunkt
+      navMakingOf: 'Így készült',
+
+      // Making-of: Texte für die Seite Making-of
+      makingOfTitle: 'Így készült ez az oldal',
+      makingOfIntro: 'Ennél az oldalnál nem a dizájn a legfontosabb, hanem az, hogyan dolgozom. Itt látod, hogyan haladtam lépésről lépésre.',
+      makingOfLogoTitle: 'A logóm',
+      makingOfLogo: [
+        'A fa a „Richard” névben az „i” helyén áll. A növekedést jelképezi. Az ágak olyanok, mint a Git ágai: verziókban és lépésekben dolgozom.',
+        'Az ágakon lévő jelek ({ }, </>, @) a kódot, a webet és a kapcsolatot jelképezik. Csak két színt használtam: sötétkéket és fehéret.'
+      ],
+      makingOfLogoIdea: 'Az ötlet és a forma tőlem származik. Az MI SVG-kódként rajzolta meg a képet.',
+      makingOfWorkTitle: 'Hogyan dolgozom',
+      makingOfWork: [
+        'Kis lépések: Minden változtatás külön commit, rövid üzenettel, például "Add navbar".',
+        'Saját munkamásolat: Minden új funkciónak saját ága van. A main ág stabil marad.',
+        'Ellenőrzés beolvasztás előtt: Az új részek Pull Requesttel kerülnek a main ágba. Előtte kipróbálom az oldalt a böngészőben és az ng build paranccsal.',
+        'Követhető: A Git-történetben látszik, mit változtattam és mikor.',
+        'Dokumentált: A kódban rövid kommentek vannak. A lépéseimet írásban rögzítem.',
+        'Saját kód: A kódot magam írtam, főleg a tanfolyamon tanult technikákkal.'
+      ],
+      makingOfTechTitle: 'Technika',
+      makingOfTech: [
+        'Angular 17 (NgModule) és TypeScript',
+        'Bootstrap és Sass',
+        'Firebase Hosting',
+        'Három nyelv (DE, EN, HU) saját LanguageService-szel'
+      ],
+      makingOfAiTitle: 'Hol használtam MI-t',
+      makingOfAi: [
+        'Az MI megmutatta a célt és példákat a tananyagból, és átnézte a kódomat.',
+        'A logó: az ötlet, a forma és a színek tőlem származnak. Az MI SVG-kódként rajzolta meg.',
+        'A fordításokat (EN, HU) az MI javasolta. Én ellenőriztem őket.',
+        'A zászlókat (SVG) az MI írta. A fájlokat én hoztam létre.',
+        'Az MI egyforma méretűre vágta a képernyőképeimet.',
+        'A commitokat, ágakat és Pull Requesteket magam készítem.'
+      ],
+      makingOfRepo: 'A kód megtekintése a GitHubon',
 
       impressum: 'Impresszum'
     }
