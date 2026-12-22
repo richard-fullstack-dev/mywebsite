@@ -1,27 +1,50 @@
-# Mywebsite
+# Mywebsite – Portfolio von Richard
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.2.0.
+Das ist meine persönliche Portfolio-Webseite. Hier zeige ich meine Projekte und wie ich arbeite.
 
-## Development server
+Live: https://richard-fullstack.web.app
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+**Mein Logo:** <img src="readme-images/logo.png" alt="Logo von Richard" width="80" align="absmiddle">
 
-## Code scaffolding
+- Der Baum ersetzt das „i“ in „Richard“. Er steht für Wachstum. Die Äste sind wie Branches in Git: Ich arbeite in Versionen und Schritten.
+- Die Zeichen an den Ästen (`{ }`, `</>`, `@`) stehen für Code, Web und Kontakt. Ich habe nur zwei Farben benutzt: dunkelblau und weiß.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Die Idee und die Form kommen von mir. Die KI hat das Bild als Code (SVG) gezeichnet.
 
-## Build
+## Mein Schwerpunkt: Wie ich arbeite
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Diese Seite habe ich allein gebaut. Ich habe aber so gearbeitet, wie man in einem Team arbeitet. So kann jeder meine Arbeit lesen und prüfen.
 
-## Running unit tests
+- **Kleine Schritte:** Jede Änderung speichere ich einzeln (Commit) mit einer kurzen Nachricht, zum Beispiel „Add navbar“.
+- **Eigene Arbeitskopie:** Für jede neue Funktion nutze ich einen eigenen Branch (Arbeitskopie). Die Hauptversion (`main`) bleibt immer stabil.
+- **Prüfung vor dem Einbau:** Neue Teile kommen mit einem Pull Request (Vorschlag zur Prüfung) in die Hauptversion. Vorher teste ich die Seite im Browser und mit `ng build`.
+- **Nachvollziehbar:** In der Historie sieht jeder, was ich wann geändert habe. Fehler kann man leicht zurücknehmen.
+- **Dokumentiert:** Im Code stehen kurze Kommentare. Meine Schritte halte ich schriftlich fest.
+- **Eigener Code:** Ich habe den Code selbst geschrieben, hauptsächlich mit Techniken aus meinem Kurs.
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## Was kann die Seite?
 
-## Running end-to-end tests
+- Seiten: Startseite, Projekte, Kontakt und Impressum
+- Projektkarten mit Bildern (Carousel)
+- Drei Sprachen: DE, EN und HU
+- Heller und dunkler Modus
+- Footer mit Links zu GitHub, LinkedIn und E-Mail
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+## Technik
 
-## Further help
+- Angular 17 (NgModule) und TypeScript
+- Bootstrap und Sass
+- Firebase Hosting
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+## Wo ich KI genutzt habe
+
+- Die KI hat mir das Ziel und Beispiele aus dem Kursmaterial gezeigt und meinen Code geprüft.
+- Das Logo: Ich habe Idee, Form und Farben bestimmt. Die KI hat es als SVG-Code gezeichnet.
+- Die Übersetzungen (Englisch und Ungarisch) hat die KI vorgeschlagen. Ich habe sie geprüft.
+- Den Code der Flaggen (SVG) hat die KI geschrieben. Ich habe die Dateien angelegt.
+- Die KI hat meine Screenshots auf die gleiche Größe zugeschnitten.
+- Die Commits, Branches und Pull Requests mache ich selbst.
+
+## Starten
+
+Mit `npm install` und danach `ng serve` startet die Seite lokal.
