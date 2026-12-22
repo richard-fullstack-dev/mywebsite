@@ -20,7 +20,7 @@ export class LanguageService {
       themeDark: 'Dunkel',
 
       homeTitle: 'Hallo, ich bin Richard',
-      homeSubtitle: 'Junior Frontend Entwickler · Java-Backend-Ausbildung bis 05/2027',
+      homeSubtitle: 'Frontend-Entwickler · Full-Stack-Weiterbildung (Java) bis 05/2027',
       homeIntro: 'Ich lebe seit 2017 in Österreich (Fehring). Seit 2025 beschäftige ich mich mit Frontend-Entwicklung. Jetzt lerne ich Java-Backend-Entwicklung.',
       viewProjects: 'Projekte ansehen',
       frontend: 'Frontend',
@@ -54,7 +54,7 @@ export class LanguageService {
       // Kontakt: Texte für die Seite Kontakt
       contactTitle: 'Kontakt',
       contactSubtitle: 'Schreib mir gern eine Nachricht',
-      contactIntro: 'Ich bin motiviert, fleißig und gewissenhaft. Ich lerne gern Neues und gebe nicht schnell auf. Ich möchte in einem Entwickler-Team arbeiten und gemeinsam mit anderen besser werden. Wenn du eine Stelle für einen Junior Frontend Entwickler hast oder einfach mit mir sprechen möchtest, melde dich gern bei mir.',
+      contactIntro: 'Ich bin motiviert, fleißig und gewissenhaft. Ich lerne gern Neues und gebe nicht schnell auf. Ich möchte in einem Entwickler-Team arbeiten und gemeinsam mit anderen besser werden. Wenn du eine Stelle für einen Frontend Entwickler hast oder einfach mit mir sprechen möchtest, melde dich gern bei mir.',
       contactAboutTitle: 'Über mich',
       contactLocation: 'Ich lebe seit 2017 in Österreich, aktuell in 8350 Fehring.',
       contactEducation: 'Frontend-Ausbildung abgeschlossen, jetzt Java-Backend-Ausbildung bis 05/2027.',
@@ -113,7 +113,7 @@ export class LanguageService {
       themeDark: 'Dark',
 
       homeTitle: 'Hello, I am Richard',
-      homeSubtitle: 'Junior Frontend Developer · Java backend training until 05/2027',
+      homeSubtitle: 'Frontend Developer · Full-Stack Training (Java) until 05/2027',
       homeIntro: 'I have lived in Austria (Fehring) since 2017. Since 2025 I have been working on frontend development. Now I am learning Java backend development.',
       viewProjects: 'View projects',
       frontend: 'Frontend',
@@ -147,7 +147,7 @@ export class LanguageService {
       // Kontakt: Texte für die Seite Kontakt
       contactTitle: 'Contact',
       contactSubtitle: 'Feel free to send me a message',
-      contactIntro: 'I am motivated, hard-working and conscientious. I enjoy learning new things and I do not give up quickly. I want to work in a developer team and get better together with others. If you have a position for a junior frontend developer, or you just want to talk to me, please get in touch.',
+      contactIntro: 'I am motivated, hard-working and conscientious. I enjoy learning new things and I do not give up quickly. I want to work in a developer team and get better together with others. If you have a position for a frontend developer, or you just want to talk to me, please get in touch.',
       contactAboutTitle: 'About me',
       contactLocation: 'I have lived in Austria since 2017, currently in 8350 Fehring.',
       contactEducation: 'Frontend training finished, now Java backend training until 05/2027.',
@@ -206,7 +206,7 @@ export class LanguageService {
       themeDark: 'Sötét',
 
       homeTitle: 'Üdv, Richárd vagyok',
-      homeSubtitle: 'Junior frontend fejlesztő · Java backend képzés 2027. májusig',
+      homeSubtitle: 'Frontend fejlesztő · Full-stack képzés (Java) 2027. májusig',
       homeIntro: '2017 óta élek Ausztriában (Fehring). 2025 óta foglalkozom frontend fejlesztéssel. Most Java backend fejlesztést tanulok.',
       viewProjects: 'Projektek megtekintése',
       frontend: 'Frontend',
@@ -240,7 +240,7 @@ export class LanguageService {
       // Kontakt: Texte für die Seite Kontakt
       contactTitle: 'Kapcsolat',
       contactSubtitle: 'Nyugodtan írj nekem',
-      contactIntro: 'Motivált, szorgalmas és lelkiismeretes vagyok. Szívesen tanulok újat, és nem adom fel könnyen. Fejlesztői csapatban szeretnék dolgozni, és másokkal együtt fejlődni. Ha van egy junior frontend fejlesztői állásod, vagy csak beszélgetnél velem, keress bátran.',
+      contactIntro: 'Motivált, szorgalmas és lelkiismeretes vagyok. Szívesen tanulok újat, és nem adom fel könnyen. Fejlesztői csapatban szeretnék dolgozni, és másokkal együtt fejlődni. Ha van egy frontend fejlesztői állásod, vagy csak beszélgetnél velem, keress bátran.',
       contactAboutTitle: 'Rólam',
       contactLocation: '2017 óta élek Ausztriában, jelenleg a 8350 Fehringben.',
       contactEducation: 'A frontend képzés kész, most Java backend képzés 2027. májusig.',
