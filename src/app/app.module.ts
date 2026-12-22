@@ -14,6 +14,7 @@ import { initializeApp, provideFirebaseApp } from '@angular/fire/app';
 import { getAuth, provideAuth } from '@angular/fire/auth';
 import { getDatabase, provideDatabase } from '@angular/fire/database';
 import { CustomerComponent } from './customer/customer.component';
+import { MakingOfComponent } from './making-of/making-of.component';
 
 @NgModule({
   declarations: [
@@ -25,7 +26,8 @@ import { CustomerComponent } from './customer/customer.component';
     FooterComponent,
     LanguagesComponent,
     ImpressumComponent,
-    CustomerComponent
+    CustomerComponent,
+    MakingOfComponent
   ],
   imports: [
     BrowserModule,

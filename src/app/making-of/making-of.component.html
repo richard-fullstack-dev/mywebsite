@@ -1,0 +1,39 @@
+<!-- Making-of: Titel, Einleitung und vier Abschnitte mit Listen -->
+<div class="container py-5">
+    <h1>{{ language.t.makingOfTitle }}</h1>
+    <p>{{ language.t.makingOfIntro }}</p>
+
+    <!-- Logo: Titel mit kleinem Logo, zwei Punkte und die Idee -->
+    <h2 class="mt-4">
+        {{ language.t.makingOfLogoTitle }}
+        <img src="assets/logo-pill.png" alt="Logo von Richard" width="100" class="ms-2 align-middle">
+    </h2>
+    <ul>
+        <li *ngFor="let item of language.t.makingOfLogo">{{ item }}</li>
+    </ul>
+    <p>{{ language.t.makingOfLogoIdea }}</p>
+
+    <!-- Arbeitsweise: Liste aus dem LanguageService -->
+    <h2 class="mt-4">{{ language.t.makingOfWorkTitle }}</h2>
+    <ul>
+        <li *ngFor="let item of language.t.makingOfWork">{{ item }}</li>
+    </ul>
+
+    <!-- Technik: Liste aus dem LanguageService -->
+    <h2 class="mt-4">{{ language.t.makingOfTechTitle }}</h2>
+    <ul>
+        <li *ngFor="let item of language.t.makingOfTech">{{ item }}</li>
+    </ul>
+
+    <!-- KI-Einsatz: Liste aus dem LanguageService -->
+    <h2 class="mt-4">{{ language.t.makingOfAiTitle }}</h2>
+    <ul>
+        <li *ngFor="let item of language.t.makingOfAi">{{ item }}</li>
+    </ul>
+
+    <!-- Knopf: Link zum Code auf GitHub -->
+    <a class="btn btn-primary mt-3" href="https://github.com/richard-fullstack-dev/mywebsite" target="_blank">
+        <i class="bi bi-github"></i>
+        {{ language.t.makingOfRepo }}
+    </a>
+</div>
